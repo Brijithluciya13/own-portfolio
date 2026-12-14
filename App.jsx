@@ -1,10 +1,10 @@
 // 
-import Navbar from "./components/Navbar";
-import Home from "./components/Home";
-import About from "./components/About";
-import Skills from "./components/Skills";
-import Education from "./components/Education";
-import Contact from "./components/Contact";
+import Navbar from "./Navbar";
+import Home from "./Home";
+import About from "./About";
+import Skills from "./Skills";
+import Education from "./Education";
+import Contact from "./Contact";
 
 export default function App() {
   return (
