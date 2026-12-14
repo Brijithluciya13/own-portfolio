@@ -1,4 +1,4 @@
-import pic from "../assets/pic copy.jpeg";
+import pic from "./pic copy.jpeg";
 
 export default function Home() {
   return (
